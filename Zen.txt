@@ -3,7 +3,7 @@ Zen of Python
 1. Liubov Koliasa / Beautiful is better than ugly.
 2. Illia Hanzha / Explicit is better than implicit.
 3. Liliia Dzhudzhuk / Simple is better than complex.
-4.
+4. Yuliana Sarakhman / Complex is better than complicated.
 5.
 6.
 7.
