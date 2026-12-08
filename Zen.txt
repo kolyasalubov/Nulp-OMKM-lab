@@ -7,11 +7,11 @@ Zen of Python
 5. Olena Kundera / Flat is better than nested.
 6. Solomiia Naidych / Sparse is better than dense.
 7. Katerina Tkachuk / Readability counts.
-8.
-9.
-10.
-11.
-12.
+8. Serafyn Andrian / Although never is often better than *right* now.
+9. Samborskyi Illia / If the implementation is easy to explain, it may be a good idea.
+10. Hasiuk Amdrii / If the implementation is hard to explain, it's a bad idea.
+11. Chepak Boghdan / Namespaces are one honking great idea -- let's do more of those!
+12.jjjj
 13.
 14.
 15.
