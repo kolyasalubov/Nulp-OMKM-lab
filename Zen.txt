@@ -5,8 +5,8 @@ Zen of Python
 3. Liliia Dzhudzhuk / Simple is better than complex.
 4. Yuliana Sarakhman / Complex is better than complicated.
 5. Olena Kundera / Flat is better than nested.
-6. Serafyn Andrian / Errors should never pass silently.
-7.
+6. Solomiia Naidych / Sparse is better than dense.
+7. Katerina Tkachuk / Readability counts.
 8.
 9.
 10.
