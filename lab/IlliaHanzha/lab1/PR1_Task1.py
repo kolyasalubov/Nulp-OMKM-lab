@@ -10,4 +10,4 @@ AREA2 = PI * int(radius2) ** 2
 print("Площа другого кола", AREA2)
 
 AREA3 = AREA1 - AREA2
-print ("Площа кільця",AREA3)
+print (f"Площа кільця: {AREA3}")
